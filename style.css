@@ -1,0 +1,169 @@
+/* global style */
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 10px;
+}
+.clear-fix{
+    clear: both;
+}
+.container{
+    width: 80%;
+    margin: auto;
+    
+}
+
+
+/* end global style */
+.section1{
+    width: 80%;
+    text-align: center;
+    background-color: rgb(46, 46, 139);
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    
+}
+.section1 .name-job{
+    color: #ffffff;
+    padding: 8px;
+}
+.section1 .section-link a{
+    color: #ffffff;
+    background-color: rgba(172, 196, 221, 0.541);
+    border-radius: 20px;
+    padding: 10px;
+    text-decoration: none;
+}
+/* end start section1 */
+
+/* ============================================== */
+/* global of white section */
+.section{
+    width: 80%;
+    background-color: rgb(214, 214, 216);
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.section h2{
+ color: rgb(46, 46, 139);
+ border-bottom: 2px solid rgba(46, 46, 139, 0.212);
+ padding-bottom: 10px;
+}
+/* end global of white section */
+/* ============================================== */
+/* about-section section1 */
+
+#about-section .photo-and-describtion{
+    display: flex;
+}
+
+#about-section .photo-and-describtion img{
+     width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0; 
+}
+
+#about-section .photo-and-describtion .phto-description-and-link p{
+    margin-bottom: 30px;
+}
+
+#about-section .photo-and-describtion .phto-description-and-link a{
+    color: #ffffff;
+    background-color:rgb(46, 46, 139);
+    border-radius: 10px;
+    padding: 10px;
+    text-decoration: none;
+}
+
+/* end about-section section1 */
+/* ============================================== */
+/* skill-section section1 */
+#skill-section .describtion-skill-card .container{
+    display: flex;
+    flex-wrap: wrap;
+}
+#skill-section .describtion-skill-card .skill-card{
+    width: 25%;
+    padding: 5px;
+    margin: 0;
+}
+#skill-section .describtion-skill-card .skill-card .inner{
+    background-color: rgba(158, 158, 194, 0.651);
+    border-radius: 15px;
+    text-align: center;
+    padding: 10px;
+}
+/* end skill-section section1 */
+/* ============================================== */
+/* experience-section section1 */
+#experience-section .experience-card{
+    background-color: rgba(158, 158, 194, 0.651);
+    border-radius: 15px;
+    border-left: 5px solid rgb(46, 46, 139);
+    padding: 10px;
+}
+#experience-section .experience-card .photo-and-describtion-card{
+    display: flex;
+    flex-wrap: wrap;
+}
+#experience-section .experience-card .photo-and-describtion-card img{
+    width: 100px;
+    height: 100px;   
+    border-radius: 50px;
+}
+#experience-section .experience-card .photo-and-describtion-card .description-sec-pragraph h4{
+    color: rgb(46, 46, 139);
+}
+/* end experience-section section1 */
+/* ============================================== */
+/* contact-me-section section1 */
+#contact-section{
+    width: 80%;
+    background-color: rgb(46, 46, 139);
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+#contact-section h2{
+    color:#ffffff;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.212);
+    padding-bottom: 10px;
+
+}
+#contact-section p{
+    color:#ffffff;
+    padding-block: 10px;
+}
+#contact-section .section-link a{
+    color: #ffffff;
+    background-color: rgba(172, 196, 221, 0.541);
+    border-radius: 10px;
+    padding: 10px;
+    text-decoration: none;
+    margin-right: 10px;
+    margin-left: 0;
+}
+/* end experience-section section1 */
+/* ============================================== */
+/* final-section section1 */
+#final-sec{
+    width: 80%;
+    text-align: center;
+    background-color: rgb(10, 10, 31);
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+#final-sec p{
+    color: #ffffff;
+}
+#final-sec p span{
+    color: rgb(86, 86, 241);
+}
